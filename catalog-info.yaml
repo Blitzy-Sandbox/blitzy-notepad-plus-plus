@@ -3,7 +3,8 @@ kind: Component
 metadata:
   name: blitzy-notepad-plus-plus
   description: Notepad++ official repository
-  tags: []
+  tags:
+    - cpp
   annotations:
     github.com/project-slug: Blitzy-Sandbox/blitzy-notepad-plus-plus
     backstage.io/source-location: url:https://github.com/Blitzy-Sandbox/blitzy-notepad-plus-plus/tree/master/
@@ -13,3 +14,4 @@ spec:
   lifecycle: production
   owner: blitzy-sandbox
   system: blitzy-sandbox-projects
+
