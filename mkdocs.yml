@@ -1,0 +1,21 @@
+site_name: Notepad++
+site_description: Free source code editor and Notepad replacement for MS Windows.
+
+nav:
+  - Home: index.md
+  - Overview: overview.md
+  - Build & Setup: setup.md
+
+plugins:
+  - techdocs-core
+  - mermaid2
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid
